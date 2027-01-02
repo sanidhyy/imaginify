@@ -240,7 +240,7 @@ Useful resources and dependencies that are used in Imaginify.
 - [@radix-ui/react-label](https://www.npmjs.com/package/@radix-ui/react-label): ^2.0.2
 - [@radix-ui/react-select](https://www.npmjs.com/package/@radix-ui/react-select): ^2.0.0
 - [@radix-ui/react-slot](https://www.npmjs.com/package/@radix-ui/react-slot): ^1.0.2
-- [@radix-ui/react-toast](https://www.npmjs.com/package/@radix-ui/react-toast): ^1.1.5
+- [@radix-ui/react-toast](https://www.npmjs.com/package/@radix-ui/react-toast): ^1.3.8
 - [@stripe/stripe-js](https://www.npmjs.com/package/@stripe/stripe-js): ^3.0.10
 - [@types/node](https://www.npmjs.com/package/@types/node): ^20
 - [@types/qs](https://www.npmjs.com/package/@types/qs): ^6.15.1
