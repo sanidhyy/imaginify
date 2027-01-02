@@ -39,8 +39,8 @@ importers:
         specifier: ^0.7.0
         version: 0.7.1
       cloudinary:
-        specifier: ^2.0.3
-        version: 2.11.0
+        specifier: ^2.12.1
+        version: 2.12.1
       clsx:
         specifier: ^2.1.0
         version: 2.1.1
@@ -1259,8 +1259,8 @@ packages:
   client-only@0.0.1:
     resolution: {integrity: sha512-IV3Ou0jSMzZrd3pZ48nLkT9DA7Ag1pnPzaiQhpW7c3RbcqqzvzzVu+L8gfqMp/8IM2MQtSiqaCxrrcfu8I8rMA==}
 
-  cloudinary@2.11.0:
-    resolution: {integrity: sha512-o2pAkDDqrzPFE/mn9GCfFjBIGQmPs++Ts6rtkFl4vY528DNHiMovKWjH16HBjeGa9iwI7eAad24aWN2emT0aww==}
+  cloudinary@2.12.1:
+    resolution: {integrity: sha512-31kgF+xf3WBvOAqL8fsT0VRrLe4NncW6OB57pWspwmkX9n4PszMeDc1m1MqfJcvh8sUQYrzzaojgO7ZX6kkHqQ==}
     engines: {node: '>=9'}
 
   clsx@2.1.1:
@@ -3932,7 +3932,7 @@ snapshots:
 
   client-only@0.0.1: {}
 
-  cloudinary@2.11.0:
+  cloudinary@2.12.1:
     dependencies:
       lodash: 4.18.1
 
