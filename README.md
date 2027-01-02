@@ -248,7 +248,7 @@ Useful resources and dependencies that are used in Imaginify.
 - [@types/react-dom](https://www.npmjs.com/package/@types/react-dom): ^18
 - [autoprefixer](https://www.npmjs.com/package/autoprefixer): ^10.0.1
 - [class-variance-authority](https://www.npmjs.com/package/class-variance-authority): ^0.7.0
-- [cloudinary](https://www.npmjs.com/package/cloudinary): ^2.0.3
+- [cloudinary](https://www.npmjs.com/package/cloudinary): ^2.12.1
 - [clsx](https://www.npmjs.com/package/clsx): ^2.1.0
 - [eslint](https://www.npmjs.com/package/eslint): ^8
 - [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 14.1.3
